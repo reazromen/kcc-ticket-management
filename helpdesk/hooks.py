@@ -29,6 +29,7 @@ before_uninstall = "helpdesk.setup.install.before_uninstall"
 after_migrate = [
     "helpdesk.search.build_index_in_background",
     "helpdesk.search.download_corpus",
+    "helpdesk.kcc.setup.after_migrate",
 ]
 
 # Full Text Search
